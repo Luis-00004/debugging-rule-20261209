@@ -1,0 +1,1 @@
+A test that has never failed proves nothing, so break it on purpose first: change the code until it goes red, then earn the green back.
